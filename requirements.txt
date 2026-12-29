@@ -1,7 +1,6 @@
 streamlit
 pypdf2
 python-docx
-openpyxlz
 pandas
 langchain-text-splitters
 google-generativeai
